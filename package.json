@@ -1,0 +1,30 @@
+{
+  "name": "chatwhat",
+  "version": "1.0.0",
+  "description": "Chatbot de demostración para WhatsApp con flujos predefinidos y menús numerados (sin IA), usando Node.js y Baileys.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "chatbot",
+    "nodejs",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "dotenv": "^16.4.5",
+    "pino": "^9.5.0",
+    "pino-pretty": "^11.3.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
